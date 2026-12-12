@@ -25,7 +25,8 @@ jobs:
           cat $(ls parts/wildmon.pck.part* | sort) > wildmon.pck
           test "$(stat -c %s wildmon.pck)" = "$SIZE"
           test "$(md5sum wildmon.pck | cut -d' ' -f1)" = "$MD5"
-          echo "tag=vk-upd-$STAMP" >> "$GITHUB_OUTPUT"
+          # kisayol halka (APK tabanindan dogrudan bu duruma): ayri etiket, zincirin basina eklenir (12 Ara)
+          if [ "$(jq -r '.shortcut // false' parts/meta.json)" = "true" ]; then echo "tag=vk-full-$STAMP" >> "$GITHUB_OUTPUT"; else echo "tag=vk-upd-$STAMP" >> "$GITHUB_OUTPUT"; fi
       - name: Release
         working-directory: vk
         env:
@@ -41,9 +42,15 @@ jobs:
           URL="https://github.com/${{ github.repository }}/releases/download/$TAG/wildmon.pck"
           # zincir: ayni APK'ya dayanan onceki halkalar korunur, yeni halka eklenir (APK degisince zincir sifirdan baslar)
           OLD='{}'; test -s latest.json && OLD=$(cat latest.json)
-          jq -c --arg u "$URL" --argjson old "$OLD" '. as $m | ($m + {pck: $u}) as $e
-            | (if ($old.min_apk == $m.min_apk) then ($old.chain // []) else [] end) as $c
-            | {stamp, commit, min_apk, size, md5, pck: $u, chain: ([$c[] | select(.stamp < $m.stamp)] + [$e | {stamp, base, commit, min_apk, size, md5, pck}])}' parts/meta.json > latest.new
+          if [ "$(jq -r '.shortcut // false' parts/meta.json)" = "true" ]; then
+            # kisayol: en ust surum degismez; halka zincirin basina (eski telefonlar ilk eslesen halkayi secer)
+            jq -c --arg u "$URL" --argjson old "$OLD" '. as $m | ($m + {pck: $u}) as $e
+              | $old + {chain: ([$e | {stamp, base, commit, min_apk, size, md5, pck}] + [($old.chain // [])[] | select(.base != $m.base or .stamp != $m.stamp)])}' parts/meta.json > latest.new
+          else
+            jq -c --arg u "$URL" --argjson old "$OLD" '. as $m | ($m + {pck: $u}) as $e
+              | (if ($old.min_apk == $m.min_apk) then ($old.chain // []) else [] end) as $c
+              | {stamp, commit, min_apk, size, md5, pck: $u, chain: ([$c[] | select(.stamp < $m.stamp or .base != $m.base)] + [$e | {stamp, base, commit, min_apk, size, md5, pck}])}' parts/meta.json > latest.new
+          fi
           mv latest.new latest.json
           jq -e '.chain | length > 0' latest.json
           git rm -q -r parts
