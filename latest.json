@@ -1,0 +1,18 @@
+{
+ "ver": 71,
+ "name": "0.38.0",
+ "apk": 70,
+ "need": 70,
+ "page": "https://huggingface.co/aufrech/blackhaul/resolve/main/BLACKHAUL.apk?download=true",
+ "new": "Orta seviye telefonlar için hafif çizim: Düşük ve Orta kalite baştan yapıldı",
+ "files": [
+  {
+   "f": "a71.pck",
+   "size": 2838924,
+   "sha": "18da127def3bececddbeed1118f3c26f581539beb587f91065dbee78f805cf35",
+   "z": "a71.pck.zst",
+   "zsize": 1105653,
+   "zsha": "a7b68d519861b162c464c400c53acac7e176b5dd68b47c32bb4cf3471d450e29"
+  }
+ ]
+}
