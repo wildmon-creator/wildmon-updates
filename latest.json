@@ -1,0 +1,419 @@
+{
+ "ver": 37,
+ "name": "0.22.0",
+ "apk": 12,
+ "new": "Korvin'in makinelerine kendi dokuları; ışık, cam, çatı ve bitki düzeltmeleri; dışarıda ekran artık kararmıyor",
+ "files": [
+  {
+   "f": "k17.pck",
+   "size": 62514444,
+   "sha": "7f867ce843d4d9eb9be5f5d74c98b59871d3983c65b0fb603d4f7c90991d6fb8"
+  },
+  {
+   "f": "l17.pck",
+   "size": 52023372,
+   "sha": "eaf70b0596fdb22c8f6fb7eb8c69ec3f98f7eaaaa0976411c6c54493c1481574"
+  },
+  {
+   "f": "m18.pck",
+   "size": 4195000,
+   "sha": "ce68eb91b384854f19d657a6d422e92e24387936590e6e0db29e2f84bd376b5a"
+  },
+  {
+   "f": "m19.pck",
+   "size": 54759996,
+   "sha": "00426d335d7c97bfe072ddd5e930da14d9c022a93a4b501a71a9636db5fb3c58"
+  },
+  {
+   "f": "a19.pck",
+   "size": 16615424,
+   "sha": "36f6bf630a2f9c765e5d3972681acea550d2bfb9653f7336a358cdfb63430e75"
+  },
+  {
+   "f": "a20.pck",
+   "size": 267656,
+   "sha": "a449ed697fbf6f2434bbeae20113fdf6ca003fd163470b677dd0df7a39b3e532"
+  },
+  {
+   "f": "m21_1.pck",
+   "size": 87861588,
+   "sha": "da69e2392a44a345f15218ce1982982456c05a330cb2672bbeb9e344d32938e4"
+  },
+  {
+   "f": "m21_2.pck",
+   "size": 87492036,
+   "sha": "58ec268562a34a640d18798476b6233d691ad9ac32e9562748cd97663f4f0ab6"
+  },
+  {
+   "f": "m21_3.pck",
+   "size": 58407980,
+   "sha": "a2466260a3aeef0940ac5773139e7488a470fd2d7d31420d2998502c3c65cf08"
+  },
+  {
+   "f": "a21.pck",
+   "size": 16482916,
+   "sha": "acd19191720ede97eaa0478bfc007ff01defbf47fc69290a7eeda0c83db4e9e2"
+  },
+  {
+   "f": "a22.pck",
+   "size": 132576,
+   "sha": "90806ab0ae7e35ffade93ae9379983080a8c3793b81d530e1b850b10ef588882"
+  },
+  {
+   "f": "m23_1.pck",
+   "size": 87144560,
+   "sha": "8b8b1a689f7adfaf7f4e626a4eaa6cae166a05d534bcd6f75ba3c73195910b4e"
+  },
+  {
+   "f": "m23_2.pck",
+   "size": 87186480,
+   "sha": "2f6bc821618bf9fa07b38e037b679e4e3a71034b319dda34964eccc68184bf25"
+  },
+  {
+   "f": "m23_3.pck",
+   "size": 87918568,
+   "sha": "d044af6d7b30d9c3912a3424ddd13d1a4efc1906bb68639d511e9ebe00a893bc"
+  },
+  {
+   "f": "m23_4.pck",
+   "size": 86040256,
+   "sha": "62e39bb4cb06a032a3358d199b02797d685cda9d94478db74a128a058de7d6b0"
+  },
+  {
+   "f": "m23_5.pck",
+   "size": 35654476,
+   "sha": "17b1fa874b58d0094a14daad831c692bf520fdacf96fc296a61bfb124ce3b5c3"
+  },
+  {
+   "f": "a23.pck",
+   "size": 7820416,
+   "sha": "c19573ba61c6af2606776f36a9d7a17bbf4396a0000339a515f7b1e2e32c9cbd"
+  },
+  {
+   "f": "m24_1.pck",
+   "size": 85716240,
+   "sha": "0afbd506f0d0b02f37b900444bd2fa177f4adae8e230181478770a8b2da3e77f"
+  },
+  {
+   "f": "m24_2.pck",
+   "size": 87924200,
+   "sha": "f163af3b0743bcfaa7744a62a6777d3032a25ab660a6042664f03717205fd888"
+  },
+  {
+   "f": "m24_3.pck",
+   "size": 87810680,
+   "sha": "1485a3e00f746860fc3a9a4951a72c17fcf3804f0c0dd0bc86b0d639549fada9"
+  },
+  {
+   "f": "m24_4.pck",
+   "size": 56341872,
+   "sha": "e6ab13a283607f05eafd816b01de537d2509f200a77a323dd4966df311b69743"
+  },
+  {
+   "f": "a24.pck",
+   "size": 4660584,
+   "sha": "d89c214d70ef15dfbe2b9903a90171ed18ea406aeefe8d36e99857bcc3564c30"
+  },
+  {
+   "f": "m25.pck",
+   "size": 11863468,
+   "sha": "3376743507353e4f2468ecbe7a1e5441fe7448e293967f2c5243bdfa904f59ce",
+   "z": "m25.pck.zst",
+   "zsize": 6715195,
+   "zsha": "314b061efceec11a4893bd3afe985ac3720c98c8b768c5f09c41b1017fe42156"
+  },
+  {
+   "f": "a25.pck",
+   "size": 770520,
+   "sha": "61e716b50483f52daab22477b8a6daa43b7cd59fad27f5e4356762d588a865b9",
+   "z": "a25.pck.zst",
+   "zsize": 475357,
+   "zsha": "f4f9b5711fe0861ac584f366aee4697289ee02fd3fba0f0c97489a9937271c91"
+  },
+  {
+   "f": "m26_1.pck",
+   "size": 87940164,
+   "sha": "77c085ebe848c828c32cfbcadca6b4c1c845287f2b64146b448687934a994beb",
+   "z": "m26_1.pck.zst",
+   "zsize": 59105177,
+   "zsha": "de23ecdd7863e5f8b8ef23d1afa0f911329df831bf3be5d0733284881e184c97"
+  },
+  {
+   "f": "m26_2.pck",
+   "size": 87905796,
+   "sha": "2c20e9a797e2e1ef3173ec75a544f7f38da9405e374bb691613c6d5ddc468c22",
+   "z": "m26_2.pck.zst",
+   "zsize": 57380351,
+   "zsha": "ac4c6553eee9a49faca590ebc6f5548d31684ac99309cb19f7e1cd23cee06d94"
+  },
+  {
+   "f": "m26_3.pck",
+   "size": 87107024,
+   "sha": "2cada8b1bbf88a7b804ad1f0079ac337d8ebd854f38220bfbaf30416bad29aa7",
+   "z": "m26_3.pck.zst",
+   "zsize": 55440459,
+   "zsha": "2994f1b87c86b881fbc8485e03222b2d2cd16ed97d8a257f19720f06502b683d"
+  },
+  {
+   "f": "m26_4.pck",
+   "size": 87492420,
+   "sha": "9a6af7904fbb498f26ac7b3de5eb7e2407fb2cb11956eabae19b4569550a21af",
+   "z": "m26_4.pck.zst",
+   "zsize": 54594111,
+   "zsha": "a9222438db7f557d5250660a9634a7fb709f95dc86bea500ce27231a6389901f"
+  },
+  {
+   "f": "m26_5.pck",
+   "size": 87776100,
+   "sha": "8c4f618b9c688d6d8df4f4f77bf1fc18fd2c0f746ca8a9512f0ce17113298ea6",
+   "z": "m26_5.pck.zst",
+   "zsize": 61220757,
+   "zsha": "337e85aecc1154740e5771efede10b786eb45cf909d5d4f691fbbc1d441031a1"
+  },
+  {
+   "f": "m26_6.pck",
+   "size": 65311552,
+   "sha": "b91ea1e983f060eec04909bbc4cdcddd1bfae9f4bc07f315f5484f3f36f50fc3",
+   "z": "m26_6.pck.zst",
+   "zsize": 41214172,
+   "zsha": "cc6eadcc216f65bc177117deb15aa9a059f47e55ae222ac2725b6c5e88a64981"
+  },
+  {
+   "f": "a26.pck",
+   "size": 10753368,
+   "sha": "6e6a407f1e87eb04e75a7b7e33d651bb25377b33b92a4b473f336f2fd4620e91",
+   "z": "a26.pck.zst",
+   "zsize": 8384480,
+   "zsha": "ee8f30c7c8dfc2f46be3ff487ea38671ef0f1d6db28497e7fc027ee5b715cbed"
+  },
+  {
+   "f": "m27_1.pck",
+   "size": 87491448,
+   "sha": "fd2ad9f8be5205f1846c38188a1451556813d9e095820cb240e3b6107154d05e",
+   "z": "m27_1.pck.zst",
+   "zsize": 67861097,
+   "zsha": "08861fd30d97f996bb195d160df685aef0ce74e445822ecfe35a1094d53fc19b"
+  },
+  {
+   "f": "m27_2.pck",
+   "size": 39342616,
+   "sha": "7eb4ee8d134664e3d9f76c5ee2b5d88ea677b1c3af8f4e580c52d65a199e7865",
+   "z": "m27_2.pck.zst",
+   "zsize": 27251123,
+   "zsha": "93fce15c930a5d3df97f34bf368da0569e741a07f87c46a701f9e59aeb0fb972"
+  },
+  {
+   "f": "a27.pck",
+   "size": 7437644,
+   "sha": "aa911e43e05f291cbd7a2570479d1ad122ef3c558cafd6da9cf575424c195a46",
+   "z": "a27.pck.zst",
+   "zsize": 6457374,
+   "zsha": "d0a091fa19a431ba7e5ad0df310564278a9f82f743cff5a616546582e0e45eba"
+  },
+  {
+   "f": "m28.pck",
+   "size": 221104,
+   "sha": "5aebb8b526922ae30019f35239d4934ff3dba9304663a5fef2e51861b48e5fb8"
+  },
+  {
+   "f": "a28.pck",
+   "size": 478708,
+   "sha": "b7b354f86b09af515328593ccc7f9dcf0fc04ebd18d937722d2528dd3a6f020f",
+   "z": "a28.pck.zst",
+   "zsize": 247662,
+   "zsha": "dcbdf466f1de655555768cb9666d8edb57f66207efa171ff547d9cf7959a5982"
+  },
+  {
+   "f": "a29.pck",
+   "size": 747932,
+   "sha": "828f5d5f76b3d2d07343880c18af24d8196cef0166d156b9065ca328aa17d49a",
+   "z": "a29.pck.zst",
+   "zsize": 493310,
+   "zsha": "e7825637ae4e87880d777fc7e01cfd2f697a7398f30f3a81cc58919decfebba5"
+  },
+  {
+   "f": "m30_1.pck",
+   "size": 87327152,
+   "sha": "3ef04f0b6924edb0f7f072203f15f5cf68998eb545db8f1342b7d1e2bc70cef1",
+   "z": "m30_1.pck.zst",
+   "zsize": 75233710,
+   "zsha": "ada9bc182933076a4d67fb02cf86e7de57315387e079e8804f4d3770ab84902d"
+  },
+  {
+   "f": "m30_2.pck",
+   "size": 66810052,
+   "sha": "38d729db8b0c04d5b413eed524e86ac627bdca5869cce4c34aa40062177c2f8e",
+   "z": "m30_2.pck.zst",
+   "zsize": 54080817,
+   "zsha": "40bc4c20e89ad6f2574fc2a651abcd2768eab4c598c2f5c62093fdf9906d0bcf"
+  },
+  {
+   "f": "a30.pck",
+   "size": 29708852,
+   "sha": "243afd9f400b1b0ce8d7d5d1ebaf72fbf4526b67aa3add1f4e1ea7d7548a59df",
+   "z": "a30.pck.zst",
+   "zsize": 24405795,
+   "zsha": "d0abeaa3d8c4943a544bf1ffdeea139e6bd82eb0915eee7f0b6548455f571c5f"
+  },
+  {
+   "f": "m31.pck",
+   "size": 358124,
+   "sha": "651724b8f06b993750e0eee2c669ceb6c60453d8661f3d7a9895f8bad8f8f888",
+   "z": "m31.pck.zst",
+   "zsize": 280016,
+   "zsha": "6999f6a1f6d4e29bfc5432df4a7962151b3121d452615930924af03e2c95579e"
+  },
+  {
+   "f": "a31.pck",
+   "size": 6883224,
+   "sha": "974e83548b78df2ad54674c62046d8d096d9e9d9669a0d9432820f2e4b524adf",
+   "z": "a31.pck.zst",
+   "zsize": 5480215,
+   "zsha": "c8805159a1a493099e9903721b3bc6e29575628d72e71b3f54246c3554be5bf7"
+  },
+  {
+   "f": "m32.pck",
+   "size": 1573608,
+   "sha": "56d70cb261c67de61f97419009a39b45b32aaaa56fef5f83aa77efdca0281368",
+   "z": "m32.pck.zst",
+   "zsize": 749264,
+   "zsha": "cd63a2633ae803cb26922e35225c36638e54cc659920ef084157446c608ea90b"
+  },
+  {
+   "f": "a32.pck",
+   "size": 617668,
+   "sha": "2bc66c73feb3747b6e70cab40e526923621eeaed3c124bdbe69aea91b42f167e",
+   "z": "a32.pck.zst",
+   "zsize": 354980,
+   "zsha": "f5ee444bacdf4c90f7dc796d488bfeb38a7e7b60dec5235366c35c49343cdea2"
+  },
+  {
+   "f": "m33.pck",
+   "size": 37753888,
+   "sha": "0371643add3acba8b9f0a47ec2a212ca4ef64e3b80f0329b82f99d788838d86e",
+   "z": "m33.pck.zst",
+   "zsize": 10632227,
+   "zsha": "cb2274d81c67a488cd2b5a5a05c666ce09755e91cb5083606a3563e14332db6f"
+  },
+  {
+   "f": "a33.pck",
+   "size": 12373000,
+   "sha": "f547f5e777d68c9e298fbe5f271e75e52ff8d5fb5a2ed9f9ef765776643662df",
+   "z": "a33.pck.zst",
+   "zsize": 9050035,
+   "zsha": "e68f93da3e0b3ce59f003f10ea26c8dcd7e49bdf950fc88305ac9dfd83a7047a"
+  },
+  {
+   "f": "a34.pck",
+   "size": 65940992,
+   "sha": "9975791f3671a7cd24143b626d693ee9ae885ebe7607d674db71d3b716dfa38f",
+   "z": "a34.pck.zst",
+   "zsize": 41094606,
+   "zsha": "734bb603df428a8074d921e8eb1e4d407f75e675d3f2c90bc7e699c0fe474695"
+  },
+  {
+   "f": "m34_1.pck",
+   "size": 87356000,
+   "sha": "d70ed8545c960deaf6ab9cf95346323fbbe61e5d666e347df5287a7c1b29e2b1",
+   "z": "m34_1.pck.zst",
+   "zsize": 31182506,
+   "zsha": "ca9d75eb6eab7646d9375603b65137119ddf75750971d676b86417530fda7dc9"
+  },
+  {
+   "f": "m34_2.pck",
+   "size": 87879900,
+   "sha": "4e095ff4db11a13dc64cd45346fd49b5221c9c3f64119ed54ae9ae6b7a667e6a",
+   "z": "m34_2.pck.zst",
+   "zsize": 33648258,
+   "zsha": "3c6c255d26d98b7187a8c70769680373f8b260be7f71dcfd6539ea441343f0d5"
+  },
+  {
+   "f": "m34_3.pck",
+   "size": 87364764,
+   "sha": "fa0235d2632b2e263489a8afeb43acd554e76ce11165553c3a786df517746703",
+   "z": "m34_3.pck.zst",
+   "zsize": 27166096,
+   "zsha": "d3376164c15449b2b96708a7348eda8c9a766480ebc700a4a25800d928e969f7"
+  },
+  {
+   "f": "m34_4.pck",
+   "size": 87807636,
+   "sha": "93eab362b252691a334cd7ebc5353d1d5f81fc33bdca126220f4193d84923393",
+   "z": "m34_4.pck.zst",
+   "zsize": 35264258,
+   "zsha": "833a0e3dc1cdb64cfac884b2e76b014f3e026fecdcaa74fd1f738379fffccb1f"
+  },
+  {
+   "f": "m34_5.pck",
+   "size": 3219972,
+   "sha": "0cf6a4872840b662580f9aac87ab6c049066321afb2efbcf3490c298568b45fb",
+   "z": "m34_5.pck.zst",
+   "zsize": 878188,
+   "zsha": "c1f814b30a2eb9be251aff398cf2720e715b785078af7f6b26738370b08a3b84"
+  },
+  {
+   "f": "m35.pck",
+   "size": 27048928,
+   "sha": "e6b9bada69dbadd5494af98b0a67537479f594172cef83d5a3aee56b3b476bf8",
+   "z": "m35.pck.zst",
+   "zsize": 17415585,
+   "zsha": "c10f56e2c29d6e3e4ae6b471536bfb38b0cb9b0b5c9fca92d1d414e5dcf1a4e1"
+  },
+  {
+   "f": "a35.pck",
+   "size": 15649052,
+   "sha": "267818018ce178cc7dff0fbe5dfda664ea53bd88d2a507c4811b9a9dd999bfa0",
+   "z": "a35.pck.zst",
+   "zsize": 10716801,
+   "zsha": "3346d93b4f3f4396991b710a8bf852dc5ece3ca4058ca275e6391160ad985bed"
+  },
+  {
+   "f": "m36.pck",
+   "size": 12011248,
+   "sha": "f0444fda970350c779a5a82cced11eb3bf9ecf55edfa4ce466493ab425a466f9",
+   "z": "m36.pck.zst",
+   "zsize": 5051770,
+   "zsha": "8b35fb4f75d32f079edd82da12685669e1f2ac4107e284246b15f1bee275566b"
+  },
+  {
+   "f": "a36.pck",
+   "size": 2765840,
+   "sha": "b4d9df69721273ab116572b994b4c4efd13ae26551f59d1a3a93c9b9915b22ec",
+   "z": "a36.pck.zst",
+   "zsize": 1089184,
+   "zsha": "622d4595b7f6fec20fb8b6782cd6790bbd7a40833df43087c2bddc8800a2d2da"
+  },
+  {
+   "f": "m37_1.pck",
+   "size": 86901476,
+   "sha": "86b8c4629b8231abbab497a1d262d8db10e13ba384111c135b780012bb19cf30",
+   "z": "m37_1.pck.zst",
+   "zsize": 59029233,
+   "zsha": "5710b1ae885560258bde9ad3973a33a3bceb560b7316e02e4e41cf93ba073467"
+  },
+  {
+   "f": "m37_2.pck",
+   "size": 85853220,
+   "sha": "f9a0dcde0cb65e656251bec051cdb814ce780967d37c1369599b3b795208b549",
+   "z": "m37_2.pck.zst",
+   "zsize": 58005828,
+   "zsha": "897297d6cfd6927aa1f5415c7d3c9592b22e8ee69b9682f6c7e1cad2436cc05b"
+  },
+  {
+   "f": "m37_3.pck",
+   "size": 6696208,
+   "sha": "39c5d81815198dcb013ba331e021ccdee34fed5b4fe22bacb8282a6b6cb6a0dd",
+   "z": "m37_3.pck.zst",
+   "zsize": 6525213,
+   "zsha": "2427b5144ee87f9ede6fefe79483206f09906028df372ac255ff010dcf6dec8a"
+  },
+  {
+   "f": "a37.pck",
+   "size": 3280376,
+   "sha": "38d14d7cc3c6f192045681351eccea6d1f823add945042bf354917f29379c915",
+   "z": "a37.pck.zst",
+   "zsize": 1508643,
+   "zsha": "00ce756cd806ce9dbedf7371d4e25e0cee0bcff7c360da9e3872930bdcab376d"
+  }
+ ]
+}
